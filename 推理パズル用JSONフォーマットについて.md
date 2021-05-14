@@ -14,15 +14,15 @@
     {
       "contents": "発表順",
       "subelements": [
-        {"type": 1, "contents1": "前", "contents2": "後", "size": 5}
+        {"type": 1, "contents1": "前", "contents2": "後", "start": 0, "size": 5}
       ],
       "items": ["1番目", "2番目", "3番目", "4番目", "5番目"]
     },
     {
       "contents": "テーマ",
       "subelements": [
-        {"type": 0, "contents": "インドア", "size": 2},
-        {"type": 0, "contents": "アウトドア", "size": 3}
+        {"type": 0, "contents": "インドア", "start": 0, "size": 2},
+        {"type": 0, "contents": "アウトドア", "start": 2, "size": 3}
       ],
       "items": ["パズル", "読書", "登山", "テニス", "ドライブ"]
     }
@@ -47,4 +47,5 @@
   - `0`：普通のサブ要素。「アウトドア」とか「インドア」とか
   - `1`：端のサブ要素。「←多」とか「→少」とか
 - `contents`：↑のタイプによって個数が異なるので注意
+- `start`：サブカテゴリの開始インデックス
 - `size`: サブカテゴリが何項目にまたがるか
