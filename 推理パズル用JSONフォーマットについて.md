@@ -9,24 +9,21 @@
     {
       "contents": "名前",
       "subelements": [],
-      "subindex": [null, null, null, null, null],
       "items": ["レイナ", "ミスミ", "ドミノ", "アイン", "マドカ"]
     },
     {
       "contents": "発表順",
       "subelements": [
-        {"type": 1, "contents1": "前", "contents2": "後"}
+        {"type": 1, "contents1": "前", "contents2": "後", "size": 5}
       ],
-      "subindex": [0, 0, 0, 0, 0],
       "items": ["1番目", "2番目", "3番目", "4番目", "5番目"]
     },
     {
       "contents": "テーマ",
       "subelements": [
-        {"type": 0, "contents": "インドア"},
-        {"type": 0, "contents": "アウトドア"}
+        {"type": 0, "contents": "インドア", "size": 2},
+        {"type": 0, "contents": "アウトドア", "size": 3}
       ],
-      "subindex": [0, 0, 1, 1, 1],
       "items": ["パズル", "読書", "登山", "テニス", "ドライブ"]
     }
   ]
@@ -42,7 +39,6 @@
 - `elements`：各要素についてまとめたオブジェクトの配列
   - `contents`：要素名。「名前」とか
   - `subelements`：サブ要素についてのオブジェクトの配列（後述）
-  - `subindex`：各項目がどのサブ要素に属するかの番号をまとめた配列
   - `items`：各項目の中身をまとめた配列。プレースホルダーあり。
 - `cells`：JSON形式では扱わないが、本体では扱う。四次元配列。
 
@@ -51,3 +47,4 @@
   - `0`：普通のサブ要素。「アウトドア」とか「インドア」とか
   - `1`：端のサブ要素。「←多」とか「→少」とか
 - `contents`：↑のタイプによって個数が異なるので注意
+- `size`: サブカテゴリが何項目にまたがるか
